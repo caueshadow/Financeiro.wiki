@@ -7,3 +7,5 @@ Necessidade crescente de indivíduos e empresas em manter um controle rigoroso e
 Para saber mais acesse:
 
 [Requisitos não Funcionais](https://github.com/caueshadow/Financeiro/wiki/REQUISITOS-NÃO-FUNCIONAIS-DE-USUÁRIO:)
+
+[Requisitos Funcionais](https://github.com/caueshadow/Financeiro/wiki/Requisitos-Funcionais-de-Usuário:)
