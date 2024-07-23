@@ -1,5 +1,3 @@
-# Sistema Financeiro
-
 **Objetivo**:
 
 Proporcionar uma ferramenta eficiente e intuitiva que permita aos usuários controlar e organizar suas finanças pessoais ou empresariais de maneira eficaz. Esse software deve facilitar o acompanhamento de despesas, planejamento orçamentário, geração de relatórios financeiros, e oferecer insights  para a tomada de decisões. Além disso, deve garantir a segurança e confiabilidade dos dados financeiros armazenados, promovendo uma gestão financeira mais transparente e organizada.
