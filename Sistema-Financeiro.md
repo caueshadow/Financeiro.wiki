@@ -5,4 +5,5 @@ Proporcionar uma ferramenta eficiente e intuitiva que permita aos usuários cont
 Necessidade crescente de indivíduos e empresas em manter um controle rigoroso e eficiente de suas finanças. Em um mundo onde as transações financeiras ocorrem em ritmo acelerado e as decisões financeiras precisam ser tomadas com base em dados precisos e atualizados, um sistema que centralize todas essas informações torna-se essencial.
 
 Para saber mais acesse:
+
 [Requisitos não Funcionais](https://github.com/caueshadow/Financeiro/wiki/REQUISITOS-NÃO-FUNCIONAIS-DE-USUÁRIO:)
