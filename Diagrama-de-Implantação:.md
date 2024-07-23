@@ -1,1 +1,1 @@
-![a](https://www.notion.so/Sistema-Financeiro-74b3309fdec5423099800a768e06d3fb?pvs=4#cef43d298e8b44fd998a057c48629409)
+![](https://file.notion.so/f/f/c4abf7b0-3992-417f-b75d-188a8f286e58/99fae608-bae0-4d49-9128-4097fde9151b/Untitled.png?id=cef43d29-8e8b-44fd-998a-057c48629409&table=block&spaceId=c4abf7b0-3992-417f-b75d-188a8f286e58&expirationTimestamp=1721865600000&signature=cvNiBDgSRDokLpt3b4YVD2t4WMvaQXWrEY2CkjzAfLA&downloadName=Untitled.png)
