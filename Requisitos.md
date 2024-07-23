@@ -1,0 +1,7 @@
+**RF1 - Validação de Senha**
+
+O sistema deve exigir uma senha ao usuário para poder ser efetuado o login, após validar e confirmar que está correta será permitido o acesso ao sistema. 
+
+**RF2 - Verificação de Usuário**
+
+Assim que o usuário clicar no botão de login o sistema deve verificar se há uma conta com esse usuário e senha, caso não exista será exibido um erro e caso os campos estejam vazios também será exibido.
